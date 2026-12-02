@@ -1,4 +1,4 @@
-```html
+
 <!DOCTYPE html>
 <html lang="id">
 <head>
@@ -30,12 +30,10 @@ body{
   text-align:center;
   overflow-x:hidden;
   position:relative;
-  background:
-    radial-gradient(ellipse at 50% 35%,
-      #861b13 0%,#500606 48%,#160202 100%);
+  background:radial-gradient(ellipse at 50% 35%,#861b13 0%,#500606 48%,#160202 100%);
 }
 
-/* Latar kelenteng megah */
+/* Latar kelenteng */
 .temple-bg{
   position:fixed;
   inset:0;
@@ -43,10 +41,8 @@ body{
   overflow:hidden;
   pointer-events:none;
   background:
-    radial-gradient(ellipse at 50% 65%,
-      #d38a241c 0%,transparent 45%),
-    linear-gradient(180deg,
-      #180303 0%,#570707 38%,#290303 100%);
+    radial-gradient(ellipse at 50% 65%,#d38a241c 0%,transparent 45%),
+    linear-gradient(180deg,#180303 0%,#570707 38%,#290303 100%);
 }
 
 .temple-bg svg{
@@ -56,19 +52,16 @@ body{
   height:100%;
 }
 
-/* Cahaya emas di tengah */
 .temple-bg:after{
   content:"";
   position:absolute;
   inset:0;
   background:
-    radial-gradient(ellipse at center,
-      #28020235 0%,#18010150 55%,#1000009c 100%),
-    linear-gradient(90deg,
-      #16010155,transparent 25%,transparent 75%,#16010155);
+    radial-gradient(ellipse at center,#28020235 0%,#18010150 55%,#1000009c 100%),
+    linear-gradient(90deg,#16010155,transparent 25%,transparent 75%,#16010155);
 }
 
-/* Naga dekorasi */
+/* Naga */
 .dragon{
   position:fixed;
   z-index:1;
@@ -79,10 +72,8 @@ body{
   pointer-events:none;
   animation:dragonFloat 5s ease-in-out infinite;
 }
-.dragon-left{
-  left:1%;
-  transform:rotate(-20deg);
-}
+
+.dragon-left{left:1%;transform:rotate(-20deg)}
 .dragon-right{
   right:1%;
   transform:scaleX(-1) rotate(-20deg);
@@ -105,6 +96,7 @@ body{
   animation:swing 3s ease-in-out infinite;
   pointer-events:none;
 }
+
 .lantern:before{
   content:"";
   position:absolute;
@@ -114,6 +106,7 @@ body{
   bottom:88%;
   left:50%;
 }
+
 .lantern-one{left:9%}
 .lantern-two{right:9%;animation-delay:1.5s}
 
@@ -132,6 +125,7 @@ body{
   pointer-events:none;
   animation:lionDance 2.4s ease-in-out infinite;
 }
+
 .lion-left{left:0}
 .lion-right{right:0;animation-delay:1.2s}
 
@@ -154,18 +148,18 @@ body{
   pointer-events:none;
   z-index:1;
 }
+
 .corner-a{top:-100px;left:-90px}
 .corner-b{bottom:-110px;right:-80px}
 
-/* Konten countdown */
+/* Konten utama */
 .page{
   width:min(790px,94%);
   padding:24px 16px;
   position:relative;
   z-index:2;
   margin:auto;
-  background:
-    linear-gradient(145deg,#320303a8,#1b0101c9);
+  background:linear-gradient(145deg,#320303a8,#1b0101c9);
   border:1px solid #e8bd634d;
   border-radius:24px;
   box-shadow:
@@ -195,9 +189,7 @@ h1{
   line-height:1.03;
   margin:8px 0;
   color:#ffe4a0;
-  text-shadow:
-    0 2px 0 #8e4a10,
-    0 0 25px #ffbd4566;
+  text-shadow:0 2px 0 #8e4a10,0 0 25px #ffbd4566;
 }
 
 .subtitle{
@@ -216,12 +208,12 @@ h1{
 .divider{
   width:130px;
   height:2px;
-  background:linear-gradient(
-    90deg,transparent,#ffe3a0,#d99a31,transparent);
+  background:linear-gradient(90deg,transparent,#ffe3a0,#d99a31,transparent);
   margin:17px auto;
   box-shadow:0 0 12px #ffc34c66;
 }
 
+/* Countdown */
 .countdown{
   display:grid;
   grid-template-columns:repeat(4,minmax(0,1fr));
@@ -233,11 +225,8 @@ h1{
   padding:14px 4px;
   border:1px solid #e9bd6370;
   border-radius:12px;
-  background:
-    linear-gradient(145deg,#8c241d88,#210303c9);
-  box-shadow:
-    inset 0 0 20px #ffc8570c,
-    0 4px 15px #00000033;
+  background:linear-gradient(145deg,#8c241d88,#210303c9);
+  box-shadow:inset 0 0 20px #ffc8570c,0 4px 15px #00000033;
 }
 
 .num{
@@ -274,6 +263,7 @@ h1{
   margin-top:18px;
 }
 
+/* Bintang */
 .spark{
   position:fixed;
   z-index:1;
@@ -283,6 +273,7 @@ h1{
   animation:twinkle 2s infinite alternate;
   pointer-events:none;
 }
+
 .s1{top:30%;left:12%}
 .s2{top:43%;right:12%;animation-delay:1s}
 .s3{bottom:24%;left:25%;animation-delay:.5s}
@@ -293,7 +284,7 @@ h1{
   to{opacity:.9;transform:scale(1.3)}
 }
 
-/* Efek partikel emas */
+/* Partikel emas */
 .particle{
   position:fixed;
   z-index:1;
@@ -319,6 +310,60 @@ h1{
   100%{transform:translateY(-110vh);opacity:0}
 }
 
+/* FITUR BARU: LOKASI RUMAH */
+.home-location{
+  margin:22px auto 8px;
+  padding:20px 16px;
+  max-width:520px;
+  border:1px solid #e9bd6370;
+  border-radius:16px;
+  background:linear-gradient(145deg,#8c241d88,#210303c9);
+  box-shadow:inset 0 0 20px #ffc8570c,0 4px 15px #00000033;
+}
+
+.home-location h2{
+  color:#ffdc83;
+  font-size:clamp(18px,3vw,24px);
+  letter-spacing:2px;
+  margin:0 0 10px;
+  text-shadow:0 0 15px #ffcb5570;
+}
+
+.home-location p{
+  color:#fff0bd;
+  font-family:Arial,sans-serif;
+  font-size:clamp(13px,2vw,15px);
+  line-height:1.7;
+  margin:0 0 17px;
+}
+
+.home-location a{
+  display:inline-block;
+  padding:13px 20px;
+  border:1px solid #fff0bd;
+  border-radius:50px;
+  background:linear-gradient(135deg,#ffe7a0,#d4af37);
+  color:#5c0808;
+  font-family:Arial,sans-serif;
+  font-size:clamp(11px,1.8vw,13px);
+  font-weight:700;
+  line-height:1.5;
+  text-decoration:none;
+  box-shadow:0 4px 15px #00000044;
+  transition:transform .25s ease,filter .25s ease;
+}
+
+.home-location a:hover{
+  transform:translateY(-2px);
+  filter:brightness(1.08);
+}
+
+.home-location a:focus-visible{
+  outline:3px solid #fff0bd;
+  outline-offset:4px;
+}
+
+/* Tampilan HP */
 @media(max-width:480px){
   .page{
     width:94%;
@@ -326,6 +371,7 @@ h1{
     border-radius:18px;
     margin:12px auto;
   }
+
   .countdown{gap:5px;margin:16px 0}
   .unit{padding:12px 2px}
   .label{font-size:9px;letter-spacing:1px}
@@ -342,6 +388,7 @@ h1{
   .clock{font-size:12px}
   .footer{letter-spacing:2px}
 }
+
 @media(max-height:700px){
   .page{padding-top:12px;padding-bottom:12px}
   .lanterns{margin:4px 0}
@@ -351,6 +398,7 @@ h1{
   .countdown{margin:12px 0}
   .footer{margin-top:10px}
 }
+
 @media(prefers-reduced-motion:reduce){
   *,*:before,*:after{
     animation:none!important;
@@ -362,37 +410,41 @@ h1{
 
 <body>
 
-<!-- ILUSTRASI KELENTENG SVG -->
+<!-- LATAR KELENTENG -->
 <div class="temple-bg" aria-hidden="true">
 <svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice"
-     xmlns="http://www.w3.org/2000/svg">
+xmlns="http://www.w3.org/2000/svg">
 <defs>
   <linearGradient id="roof" x1="0" y1="0" x2="0" y2="1">
     <stop offset="0" stop-color="#ed3a1b"/>
     <stop offset=".5" stop-color="#a20e0b"/>
     <stop offset="1" stop-color="#480403"/>
   </linearGradient>
+
   <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
     <stop stop-color="#fff0a3"/>
     <stop offset=".4" stop-color="#d99a32"/>
     <stop offset="1" stop-color="#7c3b0b"/>
   </linearGradient>
+
   <linearGradient id="pillar" x1="0" y1="0" x2="1" y2="0">
     <stop stop-color="#530504"/>
     <stop offset=".5" stop-color="#c51b0e"/>
     <stop offset="1" stop-color="#470202"/>
   </linearGradient>
+
   <radialGradient id="glow">
     <stop stop-color="#ffcc54" stop-opacity=".5"/>
     <stop offset="1" stop-color="#ffb52e" stop-opacity="0"/>
   </radialGradient>
+
   <pattern id="tiles" width="36" height="18" patternUnits="userSpaceOnUse">
     <path d="M0 0H36M18 0V18" stroke="#ffd16a" stroke-opacity=".45" fill="none"/>
   </pattern>
 </defs>
 
-<!-- Cahaya bulan dan lentera jauh -->
 <circle cx="720" cy="210" r="250" fill="url(#glow)"/>
+
 <g fill="#ffdc83" opacity=".8">
   <circle cx="120" cy="170" r="2"/>
   <circle cx="280" cy="250" r="2"/>
@@ -405,35 +457,22 @@ h1{
 
 <!-- Atap kelenteng utama -->
 <g stroke="#e4af48" stroke-width="3" stroke-linejoin="round">
-  <path d="M260 365 Q420 315 530 250 Q720 175 910 250 Q1020 315 1180 365
-           L1120 354 Q1000 340 910 290 Q720 225 530 290 Q440 340 320 354Z"
-        fill="url(#roof)"/>
-  <path d="M310 355 Q720 260 1130 355 L1090 382 Q720 300 350 382Z"
-        fill="#730706"/>
+  <path d="M260 365 Q420 315 530 250 Q720 175 910 250 Q1020 315 1180 365 L1120 354 Q1000 340 910 290 Q720 225 530 290 Q440 340 320 354Z" fill="url(#roof)"/>
+  <path d="M310 355 Q720 260 1130 355 L1090 382 Q720 300 350 382Z" fill="#730706"/>
   <path d="M330 356 Q720 280 1110 356" fill="none" stroke-width="5"/>
-  <path d="M530 250 Q470 220 430 238 Q455 260 490 258
-           M910 250 Q970 220 1010 238 Q985 260 950 258"
-        fill="none" stroke-width="7"/>
+  <path d="M530 250 Q470 220 430 238 Q455 260 490 258 M910 250 Q970 220 1010 238 Q985 260 950 258" fill="none" stroke-width="7"/>
   <path d="M420 331 Q720 240 1020 331" fill="none" stroke-width="2"/>
   <path d="M355 355 L355 375 M1085 355 L1085 375" fill="none"/>
 </g>
 
-<!-- Detail genteng -->
-<path d="M325 350 Q720 270 1115 350 L1080 373 Q720 300 360 373Z"
-      fill="url(#tiles)" opacity=".8"/>
+<path d="M325 350 Q720 270 1115 350 L1080 373 Q720 300 360 373Z" fill="url(#tiles)" opacity=".8"/>
 
 <!-- Atap tingkat kedua -->
 <g stroke="#e5b34c" stroke-width="3" stroke-linejoin="round">
-  <path d="M80 505 Q250 440 370 380 Q470 340 560 380
-           L510 395 Q420 385 365 420 Q260 470 120 515Z"
-        fill="url(#roof)"/>
-  <path d="M880 380 Q970 340 1075 380 Q1190 440 1360 505
-           L1320 515 Q1180 470 1075 420 Q1020 385 930 395Z"
-        fill="url(#roof)"/>
-  <path d="M110 504 Q300 445 370 405 L355 430 Q270 470 145 516Z"
-        fill="#8c0b08"/>
-  <path d="M1330 504 Q1140 445 1070 405 L1085 430 Q1170 470 1295 516Z"
-        fill="#8c0b08"/>
+  <path d="M80 505 Q250 440 370 380 Q470 340 560 380 L510 395 Q420 385 365 420 Q260 470 120 515Z" fill="url(#roof)"/>
+  <path d="M880 380 Q970 340 1075 380 Q1190 440 1360 505 L1320 515 Q1180 470 1075 420 Q1020 385 930 395Z" fill="url(#roof)"/>
+  <path d="M110 504 Q300 445 370 405 L355 430 Q270 470 145 516Z" fill="#8c0b08"/>
+  <path d="M1330 504 Q1140 445 1070 405 L1085 430 Q1170 470 1295 516Z" fill="#8c0b08"/>
 </g>
 
 <!-- Pilar utama -->
@@ -445,34 +484,28 @@ h1{
   <path d="M350 680H430 M1010 680H1090" stroke-width="8"/>
 </g>
 
-<!-- Pintu dan panel ukiran -->
+<!-- Pintu -->
 <g stroke="#dca849" stroke-width="3">
   <path d="M460 700V485 Q720 380 980 485V700Z" fill="#350302"/>
   <path d="M485 700V495 Q720 405 955 495V700Z" fill="#690805"/>
   <path d="M510 700V510 Q720 430 930 510V700Z" fill="#280202"/>
-  <path d="M720 440V700 M510 585H930 M510 640H930"
-        stroke="#b47a27" stroke-opacity=".6"/>
-  <path d="M560 540Q720 475 880 540 M560 670Q720 605 880 670"
-        fill="none" stroke="#e8bd63" stroke-opacity=".5"/>
+  <path d="M720 440V700 M510 585H930 M510 640H930" stroke="#b47a27" stroke-opacity=".6"/>
+  <path d="M560 540Q720 475 880 540 M560 670Q720 605 880 670" fill="none" stroke="#e8bd63" stroke-opacity=".5"/>
 </g>
 
-<!-- Lantai bercahaya -->
+<!-- Lantai -->
 <path d="M0 720 Q720 640 1440 720V900H0Z" fill="#160202" opacity=".8"/>
-<path d="M0 745 Q720 670 1440 745 M0 800 Q720 730 1440 800
-         M0 865 Q720 795 1440 865"
-      fill="none" stroke="#d9a246" stroke-opacity=".28" stroke-width="2"/>
+<path d="M0 745 Q720 670 1440 745 M0 800 Q720 730 1440 800 M0 865 Q720 795 1440 865" fill="none" stroke="#d9a246" stroke-opacity=".28" stroke-width="2"/>
 
-<!-- Ukiran emas di bagian samping -->
+<!-- Ukiran samping -->
 <g fill="none" stroke="url(#gold)" stroke-width="4" opacity=".8">
-  <path d="M30 560Q100 480 165 560T300 560
-           Q235 625 165 560T30 560Z"/>
-  <path d="M1140 560Q1210 480 1275 560T1410 560
-           Q1345 625 1275 560T1140 560Z"/>
+  <path d="M30 560Q100 480 165 560T300 560 Q235 625 165 560T30 560Z"/>
+  <path d="M1140 560Q1210 480 1275 560T1410 560 Q1345 625 1275 560T1140 560Z"/>
   <circle cx="165" cy="560" r="36"/>
   <circle cx="1275" cy="560" r="36"/>
 </g>
 
-<!-- Awan tradisional -->
+<!-- Awan -->
 <g fill="none" stroke="#e8b954" stroke-width="4" opacity=".4">
   <path d="M20 660Q40 620 75 645Q90 600 125 635Q160 625 170 660H20Z"/>
   <path d="M1270 660Q1290 620 1325 645Q1340 600 1375 635Q1410 625 1420 660H1270Z"/>
@@ -480,7 +513,7 @@ h1{
 </svg>
 </div>
 
-<!-- Naga, lampion dan barongsai -->
+<!-- Dekorasi -->
 <div class="dragon dragon-left">🐉</div>
 <div class="dragon dragon-right">🐉</div>
 
@@ -503,7 +536,9 @@ h1{
 <div class="particle p3"></div>
 <div class="particle p4"></div>
 
+<!-- KONTEN WEBSITE -->
 <main class="page">
+
   <div class="top">✦ SPECIAL CELEBRATION ✦</div>
 
   <div class="lanterns">🏮 🧧 🏮</div>
@@ -525,14 +560,17 @@ h1{
       <span class="num" id="days">000</span>
       <span class="label">HARI</span>
     </div>
+
     <div class="unit">
       <span class="num" id="hours">00</span>
       <span class="label">JAM</span>
     </div>
+
     <div class="unit">
       <span class="num" id="minutes">00</span>
       <span class="label">MENIT</span>
     </div>
+
     <div class="unit">
       <span class="num" id="seconds">00</span>
       <span class="label">DETIK</span>
@@ -547,14 +585,38 @@ h1{
 
   <div class="greeting gold">新年快乐</div>
 
+  <!-- FITUR ALAMAT RUMAH -->
+  <section class="home-location" aria-labelledby="home-location-title">
+
+    <h2 id="home-location-title">📍 ALAMAT RUMAH</h2>
+
+    <p>
+      Silahkan di klik tulisan berikut untuk
+      mengetahui Alamat Rumah Saya
+    </p>
+
+    <a
+      href="https://www.google.com/maps/place/Fiola+Cakes+and+Bakery/@-2.1010943,106.1279153,17z/data=!3m1!4b1!4m6!3m5!1s0x2e22c17ea5ea0d9b:0x5c53a1267540f5b4!8m2!3d-2.1010943!4d106.1304902!16s%2Fg%2F11wh3bm68w?entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      📍 KLIK DI SINI UNTUK MELIHAT ALAMAT RUMAH
+    </a>
+
+  </section>
+  <!-- AKHIR FITUR ALAMAT RUMAH -->
+
   <div class="footer">✦ EXCLUSIVE CELEBRATION BY GENK ✦</div>
+
 </main>
 
+<!-- SCRIPT COUNTDOWN DAN JAM -->
 <script>
 const target = new Date("2027-02-06T00:00:00+07:00").getTime();
 const $ = id => document.getElementById(id);
 
 function update(){
+
   const now = Date.now();
   const diff = Math.max(0, target - now);
 
@@ -577,6 +639,7 @@ function update(){
     second:"2-digit",
     hour12:false
   }).format(new Date());
+
 }
 
 update();
@@ -585,4 +648,3 @@ setInterval(update,1000);
 
 </body>
 </html>
-```
